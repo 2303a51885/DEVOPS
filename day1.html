@@ -1,0 +1,127 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>My Webpage</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            body {
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                min-height: 100vh;
+                padding: 40px 20px;
+            }
+            .container {
+                max-width: 900px;
+                margin: 0 auto;
+                background: white;
+                border-radius: 15px;
+                box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+                padding: 40px;
+            }
+            h1 {
+                color: #667eea;
+                margin-bottom: 20px;
+                animation: fadeInDown 0.8s ease;
+            }
+            p {
+                font-size: 16px;
+                line-height: 1.6;
+                color: #555;
+                margin-bottom: 15px;
+            }
+            img {
+                margin: 20px 0;
+                border-radius: 10px;
+                transition: transform 0.3s ease;
+            }
+            img:hover {
+                transform: scale(1.05);
+            }
+            button {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                border: none;
+                padding: 12px 30px;
+                border-radius: 25px;
+                cursor: pointer;
+                font-size: 16px;
+                transition: all 0.3s ease;
+                margin: 20px 0;
+            }
+            button:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 30px;
+                box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            }
+            th, td {
+                padding: 15px;
+                text-align: left;
+            }
+            th {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                font-weight: 600;
+            }
+            tr:hover {
+                background-color: #f8f9ff;
+            }
+            .loader {
+                display: flex;
+                justify-content: center;
+                margin-top: 30px;
+                animation: fadeIn 1s ease;
+            }
+            @keyframes spin {
+                0% { transform: rotate(0deg); }
+                100% { transform: rotate(360deg); }
+            }
+            @keyframes fadeInDown {
+                from { opacity: 0; transform: translateY(-20px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            @keyframes fadeIn {
+                from { opacity: 0; }
+                to { opacity: 1; }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>HELLO WORLD</h1>
+            <p>This is a sample webpage created using HTML and Node.js.</p>
+            <img src="nodejs.png" alt="Node.js Logo" width="200" height="200">
+            <p>Node.js is a powerful JavaScript runtime built on Chrome's V8 engine that allows developers to build scalable and high-performance applications.</p> 
+            <button onclick="alert('Welcome to Node.js World!')">Click Me!</button> 
+            <table border="1">
+                <tr>
+                    <th>Feature</th>
+                    <th>Description</th>
+                </tr>
+                <tr>
+                    <td>Asynchronous</td>
+                    <td>Non-blocking I/O operations</td>
+                </tr>
+                <tr>
+                    <td>Event-Driven</td>
+                    <td>Handles multiple connections efficiently</td>
+                </tr>
+                <tr>
+                    <td>Cross-Platform</td>
+                    <td>Runs on Windows, macOS, and Linux</td>
+                </tr>
+            </table>
+            <div class="loader">
+                <div style="border: 4px solid #f3f3f3; border-radius: 50%; border-top: 4px solid #667eea; width: 60px; height: 60px; animation: spin 2s linear infinite;"></div>
+            </div>
+        </div>
+    </body>
+</html>
